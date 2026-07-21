@@ -18,15 +18,15 @@ export default function ContactSection() {
           isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
         }`}
       >
-        <div className="text-center mb-16">
-          <p className="text-primary-500 font-sans text-xs tracking-[0.4em] mb-4">
+        <div className="mb-16">
+          <p className="text-center text-primary-500 font-sans text-xs tracking-[0.4em] mb-4">
             CONTACT
           </p>
-          <h2 className="font-heading text-2xl md:text-3xl text-foreground-800 mb-3 tracking-wider">
+          <h2 className="text-center font-heading text-2xl md:text-3xl text-foreground-800 mb-3 tracking-wider">
             ご予約・お問い合わせ
           </h2>
           <div className="w-12 h-[1px] bg-secondary-400 mx-auto mb-6"></div>
-          <p className="text-foreground-600 text-sm leading-relaxed max-w-md mx-auto">
+          <p className="text-foreground-600 text-sm leading-relaxed max-w-md mx-auto ms:text-left md:text-center">
             ご予約は公式LINEまたはエステ魂にて承っております。<br />
             お電話での対応も可能ですが、出られない場合がございます。
           </p>
