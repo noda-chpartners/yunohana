@@ -118,7 +118,7 @@ export default function MenuSection() {
           ))}
         </div>
 
-        <p className="text-center text-foreground-500 text-xs mt-10">
+        <p className="md:text-center text-foreground-500 text-xs mt-10">
           ※ 表示価格はすべて税込です。最新の空き状況はお電話にてご確認ください。
         </p>
       </div>
