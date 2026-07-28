@@ -17,13 +17,13 @@ export default function HeroSection() {
         {/* モバイル用 */}
         <img
           src={heromb}
-          alt="メンズエステ湯の華 - 和の癒し空間"
+          alt="リラクゼーションエステ湯の華 - 和の癒し空間"
           className="w-full h-full object-cover object-top md:hidden"
         />
         {/* PC用 */}
         <img
           src={hero}
-          alt="メンズエステ湯の華 - 和の癒し空間"
+          alt="リラクゼーションエステ湯の華 - 和の癒し空間"
           className="hidden md:block w-full h-full object-cover object-center"
         />
       </div>
@@ -31,7 +31,7 @@ export default function HeroSection() {
       <div className="relative z-10 w-full max-w-4xl mx-auto px-6 text-center">
         <div className="animate-fade-in">
           <p className="text-secondary-300 text-sm md:text-base tracking-[0.3em] mb-6 font-sans">
-            北海道・室蘭 タイ古式メンズエステ
+            北海道・室蘭 タイ古式リラクゼーションエステ
           </p>
         </div>
 
@@ -40,7 +40,7 @@ export default function HeroSection() {
             湯の華
           </h1>
           <p className="font-heading text-xl md:text-2xl text-foreground-800 tracking-[0.15em] mb-2">
-            メンズエステ
+            リラクゼーションエステ
           </p>
         </div>
 

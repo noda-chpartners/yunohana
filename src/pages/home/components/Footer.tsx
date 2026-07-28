@@ -6,7 +6,7 @@ export default function Footer() {
           湯の華
         </h2>
         <p className="text-foreground-500 text-xs tracking-wider mb-8">
-          メンズエステ
+          リラクゼーションエステ
         </p>
 
         <div className="flex items-center justify-center gap-6 mb-8">
@@ -30,10 +30,22 @@ export default function Footer() {
           </a>
         </div>
 
+        <div className="mb-8">
+          <a
+            href="https://esjob.jp/shop/50473/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 px-6 py-3 rounded-full border border-background-300 text-foreground-600 hover:text-primary-500 hover:border-primary-500 transition-colors duration-300 cursor-pointer"
+          >
+            <i className="ri-briefcase-line text-base"></i>
+            <span className="font-sans text-sm tracking-wider">求人情報</span>
+          </a>
+        </div>
+
         <div className="w-full h-[1px] bg-background-300 mb-6"></div>
 
         <p className="text-foreground-500 text-xs">
-          &copy; 2026 メンズエステ湯の華. All rights reserved.
+          &copy; 2026 リラクゼーションエステ湯の華. All rights reserved.
         </p>
       </div>
     </footer>

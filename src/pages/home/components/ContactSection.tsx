@@ -75,6 +75,33 @@ export default function ContactSection() {
           </a>
         </div>
 
+        <div className="mt-16">
+          <p className="text-center text-primary-500 font-sans text-xs tracking-[0.4em] mb-4">
+            RESERVATION
+          </p>
+          <h3 className="text-center font-heading text-xl md:text-2xl text-foreground-800 mb-3 tracking-wider">
+            各種予約サイト
+          </h3>
+          <div className="w-12 h-[1px] bg-secondary-400 mx-auto mb-8"></div>
+
+          <div className="max-w-xs mx-auto">
+            <a
+              href="https://estama.jp/shop/50473/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group flex items-center justify-center gap-3 p-6 bg-background-50 rounded-lg transition-all duration-300 hover:-translate-y-1 cursor-pointer"
+            >
+              <div className="w-11 h-11 flex-shrink-0 flex items-center justify-center rounded-full bg-primary-100/70 transition-all duration-300 group-hover:bg-primary-200/80 group-hover:scale-110">
+                <i className="ri-calendar-check-line text-xl text-primary-500"></i>
+              </div>
+              <div className="text-left">
+                <span className="block font-sans text-sm text-foreground-800 tracking-wider">エステ魂</span>
+                <span className="block text-foreground-500 text-xs">ご予約はこちら</span>
+              </div>
+            </a>
+          </div>
+        </div>
+
         <div className="text-center mt-14">
           <button
             onClick={handleCall}
