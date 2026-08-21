@@ -30,7 +30,7 @@ export default function HeroSection() {
 
       <div className="relative z-10 w-full max-w-4xl mx-auto px-6 text-center">
         <div className="animate-fade-in">
-          <p className="text-secondary-300 text-sm md:text-base tracking-[0.3em] mb-6 font-sans">
+          <p className="text-foreground-800 text-sm md:text-base tracking-[0.3em] mb-6 font-sans">
             北海道・室蘭 タイ古式リラクゼーションエステ
           </p>
         </div>
